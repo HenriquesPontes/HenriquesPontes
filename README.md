@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=true&width=600&height=100&lines=IT+and+EUC+engineer+in+Paris;Founder+of+LIVLU+Technologies;Building+ForroVivo+and+NearGlasses)](https://git.io/typing-svg)
+[![IT and EUC engineer in London, founder of LIVLU Technologies, building ForroVivo and NearGlasses](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=true&width=600&height=100&lines=IT+and+EUC+engineer+in+London;Founder+of+LIVLU+Technologies;Building+ForroVivo+and+NearGlasses)](https://git.io/typing-svg)
 
 ### Building tools that matter, bridging technology and culture.
 Focused on endpoint technology, web applications, and privacy-first solutions.
@@ -36,7 +36,7 @@ In development<br/><br/>
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,ts,react,tailwind,vercel,cloudflare,swift,apple,linux,windows,azure,git,github&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=nextjs,ts,react,tailwind,vercel,cloudflare,swift,apple,linux,windows,azure,git,github&theme=dark" alt="Next.js, TypeScript, React, Tailwind CSS, Vercel, Cloudflare, Swift, Apple, Linux, Windows, Azure, Git and GitHub" />
 </p>
 
 ---
@@ -51,15 +51,15 @@ In development<br/><br/>
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HenriquesPontes&show_icons=true&hide=contribs&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HenriquesPontes&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HenriquesPontes&theme=tokyonight&hide_border=true" alt="GitHub Streak" /><br/>
+  <a href="https://github.com/HenriquesPontes?tab=overview">View my GitHub contributions</a>
 </p>
 
 ---
 
 <div align="center">
 
-**Speaks English and Portuguese • Based in Paris**
+**Speaks English and Portuguese • Based in London**
 
 [![ForroVivo](https://img.shields.io/badge/ForroVivo-Learn_Forro-3B82F6?style=for-the-badge)](https://forrovivo.com)
 
